@@ -3,6 +3,7 @@ from alembic import command
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from bin.seed import NotEmptyError, SeedError, seed
 from geo_service.api.cities.models import City
 from geo_service.api.cities.schemas import CityOut
 from geo_service.api.countries.models import Country
@@ -12,7 +13,6 @@ from geo_service.api.languages.schemas import LanguageOut
 from geo_service.api.states.models import State
 from geo_service.api.states.schemas import StateOut
 from geo_service.database import build_engine
-from scripts.seed import NotEmptyError, SeedError, seed
 
 COUNTS = {
     "languages": 738,

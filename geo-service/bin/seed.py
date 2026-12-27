@@ -2,9 +2,9 @@
 
 Run `uv run alembic upgrade head` first to create the tables.
 
-uv run python -m scripts.seed               # fill an empty database
-uv run python -m scripts.seed --if-empty    # same, but do nothing if it already has data
-uv run python -m scripts.seed --reset       # delete all data, then load it again
+uv run python -m bin.seed               # fill an empty database
+uv run python -m bin.seed --if-empty    # same, but do nothing if it already has data
+uv run python -m bin.seed --reset       # delete all data, then load it again
 """
 
 import argparse

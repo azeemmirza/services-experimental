@@ -6,10 +6,10 @@ from alembic.config import Config
 from fastapi.testclient import TestClient
 from sqlalchemy.orm import sessionmaker
 
+from bin.seed import seed
 from geo_service.database import build_engine
 from geo_service.dependencies import get_session
 from geo_service.main import app
-from scripts.seed import seed
 
 ROOT = Path(__file__).resolve().parent.parent
 
